@@ -1,0 +1,8 @@
+{
+  "experiment": "exp02_vision_rope_fp16",
+  "precision": "fp16",
+  "fused_qkv_mlp": false,
+  "vision_rope_fp16": true,
+  "video_batched_vision": false,
+  "static_buckets": false
+}

@@ -1,0 +1,17 @@
+.venv/
+.build/
+.swiftpm/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/gpu-*/
+artifacts/ane-*/
+artifacts/exp*/
+artifacts/**/*.aimodel/
+artifacts/**/*.aimodelc/
+artifacts/tokenizer.json
+!artifacts/manifest.json
+!artifacts/README.md
+!artifacts/LICENSE
+fixtures/
+.DS_Store

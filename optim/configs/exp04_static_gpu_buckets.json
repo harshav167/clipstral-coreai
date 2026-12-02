@@ -1,0 +1,9 @@
+{
+  "experiment": "exp04_static_gpu_buckets",
+  "precision": "fp16",
+  "fused_qkv_mlp": false,
+  "vision_rope_fp16": true,
+  "video_batched_vision": false,
+  "static_buckets": true,
+  "expect_frequent_reshapes": false
+}

@@ -1,0 +1,25 @@
+[project]
+name = "mistral-multimodal-embed-builder"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.16.0",
+    "coreai-core>=1.0.0",
+    "coreai-opt[coreai]>=0.5.0",
+    "coreai-torch>=0.4.4",
+    "huggingface-hub>=2.5.0",
+    "mlx>=0.32.5",
+    "mlx-vlm",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pytest>=9.2.0",
+    "safetensors>=0.8.0",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.25.1",
+]
+
+[tool.uv.sources]
+mlx-vlm = { git = "https://github.com/Neywa-Labs/mlx-vlm.git", rev = "87d5492e4711c2db754aa70dc11b05500a3487fb" }

@@ -1,0 +1,28 @@
+{
+  "experiment": "exp00_baseline",
+  "precision": "fp16",
+  "fused_qkv_mlp": false,
+  "vision_rope_fp16": false,
+  "video_batched_vision": false,
+  "static_buckets": false,
+  "metrics_ms": {
+    "text_16": 8.8,
+    "text_32": 13.33,
+    "text_128": 22.56,
+    "text_512": 64.53,
+    "text_2048": 276.08,
+    "vision_224x224": 39.93,
+    "vision_336x336": 80.62,
+    "vision_448x448": 140.7,
+    "vision_392x672": 188.63,
+    "vision_672x672": 338.21,
+    "video_8f_224": 292.67,
+    "video_16f_224": 572.01,
+    "video_16f_336": 1136.09
+  },
+  "parity": {
+    "text_med": 1.0,
+    "vision_med": 0.999999,
+    "video_med": 0.999995
+  }
+}

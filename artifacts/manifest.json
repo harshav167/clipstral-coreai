@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepo": "mistralai/Mistral-Multimodal-Embed-1B",
+  "upstreamRevision": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+  "upstreamSafetensorsSHA256": "e1ce98fbbe92b6110f5ce54a6e3dcc80d045f0b85409c63fae2358eb36e00641",
+  "projectionDim": 1024,
+  "eosTokenID": 2,
+  "logitScale": 4.59375,
+  "tokenizerPath": "tokenizer.json",
+  "defaultVariant": "gpu-fp16",
+  "variants": [
+    {
+      "id": "gpu-fp16",
+      "target": "gpu",
+      "precision": "fp16",
+      "textAsset": "gpu-fp16/text.aimodel",
+      "visionAsset": "gpu-fp16/vision.aimodel",
+      "temporalAsset": "gpu-fp16/temporal.aimodel",
+      "textIsDynamic": true,
+      "visionIsDynamic": true,
+      "temporalIsDynamic": true,
+      "textBuckets": null,
+      "visionBuckets": null,
+      "temporalBuckets": null,
+      "totalSizeMB": 2485.71,
+      "sha256": {
+        "gpu-fp16/text.aimodel": "c0c86b40dae3a5abb423fde82f599b14453e7975180eec2d8ce316c352762d7d",
+        "gpu-fp16/vision.aimodel": "e3a30bd6d038dcc6fea49643bde17b8d76a006f9aacdda897e1ecd1e5d853d40",
+        "gpu-fp16/temporal.aimodel": "dd0bbc3df28618eb8c0ea7b4d59034d53e9745293660440e15bbf4c2a6cdcbba"
+      },
+      "metrics": {
+        "textMedianCosine": 1.0,
+        "visionMedianCosine": 0.999998,
+        "videoMedianCosine": 0.999994,
+        "retrievalNDCG10Delta": 0.0,
+        "text128MedianMs": 16.62,
+        "vision448MedianMs": 112.18,
+        "video16f224MedianMs": 439.74,
+        "aneRegionsText": 0,
+        "aneRegionsVision": 0,
+        "aneRegionsTemporal": 0
+      }
+    },
+    {
+      "id": "gpu-int8-block32",
+      "target": "gpu",
+      "precision": "int8-block32",
+      "textAsset": "gpu-int8-block32/text.aimodel",
+      "visionAsset": "gpu-int8-block32/vision.aimodel",
+      "temporalAsset": "gpu-int8-block32/temporal.aimodel",
+      "textIsDynamic": true,
+      "visionIsDynamic": true,
+      "temporalIsDynamic": true,
+      "textBuckets": null,
+      "visionBuckets": null,
+      "temporalBuckets": null,
+      "totalSizeMB": 1545.41,
+      "sha256": {
+        "gpu-int8-block32/text.aimodel": "08f81910e0b4ab93d12fb23cf863d5093a6a31feaee9f49fba9746921acb10e7",
+        "gpu-int8-block32/vision.aimodel": "0cc6d601d4ee2a31bd0223f6d2ba92b2e570321c9b1f664c0e856c6a67d2b041",
+        "gpu-int8-block32/temporal.aimodel": "b2507b137f64395abf6bbde969fa024ff76466d69693a87c21face5fdedffe5e"
+      },
+      "metrics": {
+        "textMedianCosine": 0.999942,
+        "visionMedianCosine": 0.999959,
+        "videoMedianCosine": 0.999897,
+        "retrievalNDCG10Delta": 0.0,
+        "text128MedianMs": 19.4,
+        "vision448MedianMs": 117.46,
+        "video16f224MedianMs": 502.03,
+        "aneRegionsText": 0,
+        "aneRegionsVision": 0,
+        "aneRegionsTemporal": 0
+      }
+    },
+    {
+      "id": "ane-fp16",
+      "target": "ane",
+      "precision": "fp16",
+      "textAsset": "gpu-fp16/text.aimodel",
+      "visionAsset": "ane-fp16/vision.aimodel",
+      "temporalAsset": "gpu-fp16/temporal.aimodel",
+      "textIsDynamic": true,
+      "visionIsDynamic": false,
+      "temporalIsDynamic": true,
+      "textBuckets": null,
+      "visionBuckets": [
+        [
+          224,
+          224
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          448,
+          448
+        ],
+        [
+          252,
+          448
+        ],
+        [
+          448,
+          252
+        ]
+      ],
+      "temporalBuckets": null,
+      "totalSizeMB": 818.78,
+      "sha256": {
+        "ane-fp16/vision.aimodel": "4b33cf3a19bb17baed41ce87179472bf252498115a1bb9395526c08bcb2f61d3"
+      },
+      "metrics": {
+        "textMedianCosine": null,
+        "visionMedianCosine": 0.999858,
+        "videoMedianCosine": 0.99949,
+        "retrievalNDCG10Delta": null,
+        "text128MedianMs": null,
+        "vision448MedianMs": 162.04,
+        "video16f224MedianMs": 686.66,
+        "aneRegionsText": null,
+        "aneRegionsVision": 10,
+        "aneRegionsTemporal": null
+      }
+    }
+  ]
+}
